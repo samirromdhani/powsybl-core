@@ -12,8 +12,7 @@ permissions:
 
 jobs:
   bench:
-    if: false # disable for now
-    name: Ubuntu (mvn) - mode ${{ matrix.comparison_type }}
+    name: (mvn install) mode ${{ matrix.comparison_type }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
